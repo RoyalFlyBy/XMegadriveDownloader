@@ -1,0 +1,11 @@
+dist/
+_bin/
+*.exe
+*.log
+*.part.*
+*.state
+.env
+.cookies
+release.key
+.idea/
+downloads/
